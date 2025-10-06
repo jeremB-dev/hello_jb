@@ -1,0 +1,16 @@
+<odoo>
+    <menuitem id="menu_library_root" name="Library" sequence="10"/>
+
+    <menuitem id="menu_library_books"
+              name="Books"
+              parent="menu_library_root"
+              action="action_library_books"
+              sequence="10"/>
+
+    <menuitem id="menu_library_authors"
+              name="Authors"
+              parent="menu_library_root"
+              action="action_library_authors"
+              sequence="20"/>
+</odoo>
+
